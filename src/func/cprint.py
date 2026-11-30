@@ -13,4 +13,4 @@ colors = {
     "grey": Fore.LIGHTBLACK_EX
 }
 
-print(colors[input("enter text color").lower()] + input("enter colored string"))
+print(colors[input("enter text color: ").lower()] + input("enter colored string"))
