@@ -1,5 +1,5 @@
 # pyshell
-a complete sim shell
+a crude and simple sim shell
 ## how to use
 to use do the following in order:
 use the given command's in the shell :
@@ -37,3 +37,7 @@ prototype : 1
 number : 0.0.1
 
 codename : proto
+
+**notes** : its a bit crude rn , bare with me 
+
+credits given in respective files , if no credit given , it is self made 
